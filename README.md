@@ -1,5 +1,15 @@
-## Hi there 👋
+## Welcome to my page
+**- 👯 I’m looking to collaborate on Fortnite AI projects.**
+  
+*I use many LLM's to code projects, I do AI checking for fact's,bias's, and more.*
 
+**- 📫 How to reach me:**
+
+*You can add me on discord @opensync*
+
+**- 🔭 I’m currently working on**
+
+*Using AI to make custom FortGameServers.*
 <!--
 **UrMagma/UrMagma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
